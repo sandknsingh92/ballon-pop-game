@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balloon Pop Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+
+    <h1>🎈 Balloon Pop Game</h1>
+    <p class="subtitle">Pop as many balloons as you can!</p>
+
+    <div class="score-board">
+      <div>⭐ Score: <span id="score">0</span></div>
+      <div>⏱️ Time: <span id="timer">30</span>s</div>
+      <div>🏆 Best: <span id="best">0</span></div>
+    </div>
+
+    <div class="game-area" id="gameArea">
+
+      <div class="start-screen" id="startScreen">
+        <h2>Ready to Pop? 🎈</h2>
+        <p>Tap the balloons to pop them!</p>
+        <button id="startBtn">Start Game</button>
+      </div>
+
+      <div class="game-over hidden" id="gameOver">
+        <h2>🎉 Game Over!</h2>
+        <p>Your Score: <span id="finalScore">0</span></p>
+        <button id="restartBtn">Play Again</button>
+      </div>
+
+    </div>
+
+    <p class="instruction">
+      Click or tap the balloons to pop them!
+    </p>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
